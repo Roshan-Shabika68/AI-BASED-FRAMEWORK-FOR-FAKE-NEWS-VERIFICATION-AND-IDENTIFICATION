@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake News Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">Fake News Detection</h1>
+        <p class="subtitle">Detect whether a news article is <strong>Real</strong> or <strong>Fake</strong> using Machine Learning & NLP</p>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>⚡ Fast & Accurate</h3>
+                <p>Instant verification powered by a highly trained Logistic Regression model.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔍 Deep Analysis</h3>
+                <p>Extensive text processing using TF-IDF for robust natural language understanding.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🛡️ Explainable AI</h3>
+                <p>We don't just give a result—we show you exactly which keywords influenced the decision.</p>
+            </div>
+        </div>
+
+        <div class="btn-group">
+            <a href="{{ url_for('check') }}" class="btn-primary btn-large">Start Detecting →</a>
+        </div>
+    </div>
+</body>
+</html>
